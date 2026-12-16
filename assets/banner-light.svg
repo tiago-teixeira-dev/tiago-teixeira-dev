@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 170" width="900" height="170" role="img" aria-label="Tiago Teixeira, Informatics Engineering at ISEP">
+<rect width="900" height="170" rx="10" fill="#E6F1FB"/>
+<path d="M0 120 C 160 86, 290 160, 450 126 S 740 84, 900 118 L900 160 Q900 170 890 170 L10 170 Q0 170 0 160 Z" fill="#B5D4F4"/>
+<path d="M0 144 C 185 120, 345 172, 503 146 S 768 122, 900 140 L900 160 Q900 170 890 170 L10 170 Q0 170 0 160 Z" fill="#85B7EB"/>
+<text x="450" y="66" text-anchor="middle" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:36px;font-weight:600" fill="#0C447C">Tiago Teixeira</text>
+<text x="450" y="95" text-anchor="middle" style="font-family:'Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;letter-spacing:3px" fill="#185FA5">INFORMATICS ENGINEERING · ISEP</text>
+</svg>
