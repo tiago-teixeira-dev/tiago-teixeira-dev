@@ -23,13 +23,13 @@ I study Informatics Engineering at ISEP (P.PORTO). I like building things that a
 
 ### Featured projects
 
-<a href="https://github.com/tiagoteixeira-dev/ashes-of-the-monk">
+<a href="https://github.com/tiago-teixeira-dev/ashes-of-the-monk">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/project-ashes-dark.svg">
     <img src="assets/project-ashes-light.svg" alt="Ashes of the Monk: 2D action platformer built in sprints with user stories, using Godot 4 and C#" width="100%">
   </picture>
 </a>
-<a href="https://github.com/tiagoteixeira-dev/homelab">
+<a href="https://github.com/tiago-teixeira-dev/homelab">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/project-homelab-dark.svg">
     <img src="assets/project-homelab-light.svg" alt="homelab: Raspberry Pi home server with a control dashboard, using Linux" width="100%">
@@ -50,8 +50,8 @@ I study Informatics Engineering at ISEP (P.PORTO). I like building things that a
 ### GitHub stats
 
 <p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=tiagoteixeira-dev&show_icons=true&count_private=true&hide_border=true&bg_color=00000000&title_color=378ADD&icon_color=378ADD&text_color=7D8590" alt="Tiago's GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tiagoteixeira-dev&layout=compact&hide_border=true&bg_color=00000000&title_color=378ADD&text_color=7D8590" alt="Tiago's most used languages" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=tiago-teixeira-dev&show_icons=true&count_private=true&hide_border=true&bg_color=00000000&title_color=378ADD&icon_color=378ADD&text_color=7D8590" alt="Tiago's GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tiago-teixeira-dev&layout=compact&hide_border=true&bg_color=00000000&title_color=378ADD&text_color=7D8590" alt="Tiago's most used languages" />
 </p>
 
 ---
